@@ -321,7 +321,7 @@ container healthcheck to pass.
 
 ## Family
 
-Built in the same spirit as [ReviewNudge](https://github.com/sim186/ReviewNudge):
+Built in the same spirit as [ReviewNudge](https://github.com/seamoce/ReviewNudge):
 small TypeScript service, YAML config validated with zod, honest README about
 what it will not do. ReviewNudge answers "who is sitting on this MR"; this
 answers "what is true about this MR inside Jira". They can run side by side

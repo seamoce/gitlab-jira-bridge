@@ -4,10 +4,10 @@
   "description": "Turns GitLab merge-request events into Jira labels and comments: needs-review, reviewer-<name>, approved, merged, and a branch-name comment.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sim186/gitlab-jira-bridge.git"
+    "url": "git+https://github.com/seamoce/gitlab-jira-bridge.git"
   },
   "bugs": {
-    "url": "https://github.com/sim186/gitlab-jira-bridge/issues"
+    "url": "https://github.com/seamoce/gitlab-jira-bridge/issues"
   },
   "type": "module",
   "private": true,
